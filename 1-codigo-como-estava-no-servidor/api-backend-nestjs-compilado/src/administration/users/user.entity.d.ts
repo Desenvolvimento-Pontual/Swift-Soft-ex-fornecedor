@@ -1,0 +1,32 @@
+import { Company } from '../company/company.entity';
+import { Role } from '../roles/role.entity';
+import { UserRule } from './user-rule.entity';
+import { RefreshToken } from '../../auth/refresh-token.entity';
+export declare class User {
+    id: string;
+    cpf: string | null;
+    cnpj: string | null;
+    birthdate: Date | null;
+    name: string;
+    email: string;
+    password: string;
+    phone: string | null;
+    postalCode: string | null;
+    address: string | null;
+    addressState: string | null;
+    addressCity: string | null;
+    addressNeighborhood: string | null;
+    service: string | null;
+    avatarFileId: string | null;
+    companyId: string | null;
+    roleId: string | null;
+    createdAt: Date;
+    updatedAt: Date;
+    deletedAt: Date | null;
+    emailVerifiedAt: Date | null;
+    tokenVersion: number;
+    company?: Company | null;
+    role?: Role | null;
+    tokens?: RefreshToken[];
+    extraRules?: UserRule[];
+}

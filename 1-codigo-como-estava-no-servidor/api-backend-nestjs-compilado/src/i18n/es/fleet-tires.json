@@ -1,0 +1,12 @@
+{
+  "created": "Neumatico creado con exito",
+  "listed": "Neumaticos listados con exito",
+  "empty": "No se encontraron neumaticos",
+  "found": "Neumatico encontrado",
+  "updated": "Neumatico actualizado con exito",
+  "deleted": "Neumatico eliminado con exito",
+  "single_dual_position_invalid": "dual_position no debe informarse cuando assembly_type es single",
+  "dual_dual_position_required": "dual_position es obligatorio cuando assembly_type es dual",
+  "status_reason_required": "status_reason es obligatorio para el estado informado",
+  "position_already_exists": "Ya existe un neumatico activo en esta posicion del camion"
+}

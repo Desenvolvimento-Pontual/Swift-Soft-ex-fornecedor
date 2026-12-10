@@ -1,0 +1,19 @@
+{
+  "created": "Producto y servicio creado con éxito.",
+  "updated": "Producto y servicio actualizado con éxito.",
+  "deleted": "Producto y servicio eliminado con éxito.",
+  "listed": "Productos y servicios listados con éxito.",
+  "empty": "No se encontraron productos y servicios.",
+  "found": "Producto y servicio encontrado.",
+  "not_found": "Producto y servicio no encontrado.",
+  "code_already_exists": "Ya existe un producto/servicio con este código.",
+  "company_required": "El usuario no está vinculado a una empresa.",
+  "validation": {
+    "gasoline_liters_only": "Los productos y servicios de gasolina solo pueden registrarse en litros.",
+    "diesel_arla_units": "Para ARLA y Diésel (S10/S50), la unidad debe ser litro, unidad o galón.",
+    "per_liter_requires_unit_liters": "Indique cuántos litros hay en 1 unidad para calcular el margen por litro.",
+    "per_liter_requires_gallon_liters": "Indique cuántos litros hay en 1 galón para calcular el margen por litro.",
+    "service_unit_only": "Los ítems de tipo servicio deben registrarse con unidad predeterminada \"UNIDADE\".",
+    "service_per_unit_only": "Los ítems de tipo servicio deben calcular el margen por unidad."
+  }
+}

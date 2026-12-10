@@ -1,0 +1,12 @@
+{
+  "created": "Tire created successfully",
+  "listed": "Tires listed successfully",
+  "empty": "No tires found",
+  "found": "Tire found",
+  "updated": "Tire updated successfully",
+  "deleted": "Tire removed successfully",
+  "single_dual_position_invalid": "dual_position must not be informed when assembly_type is single",
+  "dual_dual_position_required": "dual_position is required when assembly_type is dual",
+  "status_reason_required": "status_reason is required for the provided status",
+  "position_already_exists": "An active tire already exists in this truck position"
+}

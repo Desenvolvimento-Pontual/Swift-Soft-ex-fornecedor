@@ -1,0 +1,32 @@
+import { Company } from '../../../administration/company/company.entity';
+import { MeasurementUnit, Product } from '../../../administration/products/product.entity';
+import { StorageFacility } from '../facilities/storage-facility.entity';
+import { StorageTank } from '../tanks/storage-tank.entity';
+export declare class StorageBalance {
+    id: string;
+    companyId: string;
+    facilityId: string;
+    tankId: string | null;
+    productId: string;
+    lotCode: string | null;
+    systemLiters20c: string | null;
+    systemQuantity: string;
+    physicalLiters20c: string | null;
+    physicalQuantity: string;
+    reservedLiters20c: string | null;
+    reservedQuantity: string;
+    availableLiters20c: string | null;
+    availableQuantity: string;
+    varianceLiters20c: string | null;
+    varianceQuantity: string;
+    measurementUnit: MeasurementUnit | null;
+    acceptableVarianceLiters20c: string;
+    lastReconciledAt: Date | null;
+    createdAt: Date;
+    updatedAt: Date;
+    deletedAt: Date | null;
+    company?: Company;
+    facility?: StorageFacility;
+    tank?: StorageTank | null;
+    product?: Product;
+}

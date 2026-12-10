@@ -1,0 +1,2 @@
+import{c as e}from"./index-CoKrgr8r.js";async function s(t){const{data:a}=await e.get("/departments",{params:t});return a}async function c(t){const{data:a}=await e.post("/departments",t);return a.data}async function d(t,a){const{data:n}=await e.patch(`/departments/${t}`,a);return n.data}async function p(t){const{data:a}=await e.get(`/departments/${t}`);return a.data}async function o(t){const{data:a}=await e.delete(`/departments/${t}`);return a}export{c,o as d,p as g,s as l,d as u};
+//# sourceMappingURL=departments-3qW3V83T.js.map

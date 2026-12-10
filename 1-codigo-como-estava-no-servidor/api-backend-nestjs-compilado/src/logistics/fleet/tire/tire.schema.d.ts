@@ -1,0 +1,333 @@
+import { z } from 'zod';
+import { FleetTireAssemblyType, FleetTireDualPosition, FleetTireSide, FleetTireStatus } from './entities/fleet-tire.entity';
+export declare const createFleetTireSchema: z.ZodEffects<z.ZodObject<{
+    truckId: z.ZodEffects<z.ZodNullable<z.ZodString>, string, unknown>;
+    axleNumber: z.ZodNumber;
+    side: z.ZodNativeEnum<typeof FleetTireSide>;
+    assemblyType: z.ZodNativeEnum<typeof FleetTireAssemblyType>;
+    dualPosition: z.ZodOptional<z.ZodNullable<z.ZodNativeEnum<typeof FleetTireDualPosition>>>;
+    brand: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    model: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    size: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    serialNumber: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    code: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    status: z.ZodNativeEnum<typeof FleetTireStatus>;
+    statusReason: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    description: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+}, "strip", z.ZodTypeAny, {
+    description?: string;
+    code?: string;
+    status?: FleetTireStatus;
+    size?: string;
+    truckId?: string;
+    statusReason?: string;
+    axleNumber?: number;
+    side?: FleetTireSide;
+    assemblyType?: FleetTireAssemblyType;
+    dualPosition?: FleetTireDualPosition;
+    brand?: string;
+    model?: string;
+    serialNumber?: string;
+}, {
+    description?: unknown;
+    code?: unknown;
+    status?: FleetTireStatus;
+    size?: unknown;
+    truckId?: unknown;
+    statusReason?: unknown;
+    axleNumber?: number;
+    side?: FleetTireSide;
+    assemblyType?: FleetTireAssemblyType;
+    dualPosition?: FleetTireDualPosition;
+    brand?: unknown;
+    model?: unknown;
+    serialNumber?: unknown;
+}>, {
+    description?: string;
+    code?: string;
+    status?: FleetTireStatus;
+    size?: string;
+    truckId?: string;
+    statusReason?: string;
+    axleNumber?: number;
+    side?: FleetTireSide;
+    assemblyType?: FleetTireAssemblyType;
+    dualPosition?: FleetTireDualPosition;
+    brand?: string;
+    model?: string;
+    serialNumber?: string;
+}, {
+    description?: unknown;
+    code?: unknown;
+    status?: FleetTireStatus;
+    size?: unknown;
+    truckId?: unknown;
+    statusReason?: unknown;
+    axleNumber?: number;
+    side?: FleetTireSide;
+    assemblyType?: FleetTireAssemblyType;
+    dualPosition?: FleetTireDualPosition;
+    brand?: unknown;
+    model?: unknown;
+    serialNumber?: unknown;
+}>;
+export declare const updateFleetTireSchema: z.ZodEffects<z.ZodObject<{
+    truckId: z.ZodEffects<z.ZodOptional<z.ZodUnion<[z.ZodString, z.ZodNull]>>, string, unknown>;
+    axleNumber: z.ZodOptional<z.ZodNumber>;
+    side: z.ZodOptional<z.ZodNativeEnum<typeof FleetTireSide>>;
+    assemblyType: z.ZodOptional<z.ZodNativeEnum<typeof FleetTireAssemblyType>>;
+    dualPosition: z.ZodOptional<z.ZodNullable<z.ZodNativeEnum<typeof FleetTireDualPosition>>>;
+    brand: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    model: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    size: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    serialNumber: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    code: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    status: z.ZodOptional<z.ZodNativeEnum<typeof FleetTireStatus>>;
+    statusReason: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    description: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+}, "strip", z.ZodTypeAny, {
+    description?: string;
+    code?: string;
+    status?: FleetTireStatus;
+    size?: string;
+    truckId?: string;
+    statusReason?: string;
+    axleNumber?: number;
+    side?: FleetTireSide;
+    assemblyType?: FleetTireAssemblyType;
+    dualPosition?: FleetTireDualPosition;
+    brand?: string;
+    model?: string;
+    serialNumber?: string;
+}, {
+    description?: unknown;
+    code?: unknown;
+    status?: FleetTireStatus;
+    size?: unknown;
+    truckId?: unknown;
+    statusReason?: unknown;
+    axleNumber?: number;
+    side?: FleetTireSide;
+    assemblyType?: FleetTireAssemblyType;
+    dualPosition?: FleetTireDualPosition;
+    brand?: unknown;
+    model?: unknown;
+    serialNumber?: unknown;
+}>, {
+    description?: string;
+    code?: string;
+    status?: FleetTireStatus;
+    size?: string;
+    truckId?: string;
+    statusReason?: string;
+    axleNumber?: number;
+    side?: FleetTireSide;
+    assemblyType?: FleetTireAssemblyType;
+    dualPosition?: FleetTireDualPosition;
+    brand?: string;
+    model?: string;
+    serialNumber?: string;
+}, {
+    description?: unknown;
+    code?: unknown;
+    status?: FleetTireStatus;
+    size?: unknown;
+    truckId?: unknown;
+    statusReason?: unknown;
+    axleNumber?: number;
+    side?: FleetTireSide;
+    assemblyType?: FleetTireAssemblyType;
+    dualPosition?: FleetTireDualPosition;
+    brand?: unknown;
+    model?: unknown;
+    serialNumber?: unknown;
+}>;
+export declare const fleetTirePaginationSchema: z.ZodObject<{
+    page: z.ZodEffects<z.ZodDefault<z.ZodNumber>, number, unknown>;
+    limit: z.ZodEffects<z.ZodDefault<z.ZodNumber>, number, unknown>;
+    truckId: z.ZodEffects<z.ZodOptional<z.ZodString>, string, unknown>;
+    sortBy: z.ZodDefault<z.ZodEnum<["axleNumber", "status", "createdAt", "side", "assemblyType"]>>;
+    sortOrder: z.ZodDefault<z.ZodEnum<["asc", "desc"]>>;
+}, "strip", z.ZodTypeAny, {
+    page?: number;
+    limit?: number;
+    sortBy?: "createdAt" | "status" | "axleNumber" | "side" | "assemblyType";
+    sortOrder?: "asc" | "desc";
+    truckId?: string;
+}, {
+    page?: unknown;
+    limit?: unknown;
+    sortBy?: "createdAt" | "status" | "axleNumber" | "side" | "assemblyType";
+    sortOrder?: "asc" | "desc";
+    truckId?: unknown;
+}>;
+export type CreateFleetTireInput = z.infer<typeof createFleetTireSchema>;
+export type UpdateFleetTireInput = z.infer<typeof updateFleetTireSchema>;
+export type FleetTirePaginationInput = z.infer<typeof fleetTirePaginationSchema>;
+export declare class CreateFleetTireDto {
+    static schema: z.ZodEffects<z.ZodObject<{
+        truckId: z.ZodEffects<z.ZodNullable<z.ZodString>, string, unknown>;
+        axleNumber: z.ZodNumber;
+        side: z.ZodNativeEnum<typeof FleetTireSide>;
+        assemblyType: z.ZodNativeEnum<typeof FleetTireAssemblyType>;
+        dualPosition: z.ZodOptional<z.ZodNullable<z.ZodNativeEnum<typeof FleetTireDualPosition>>>;
+        brand: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        model: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        size: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        serialNumber: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        code: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        status: z.ZodNativeEnum<typeof FleetTireStatus>;
+        statusReason: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        description: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    }, "strip", z.ZodTypeAny, {
+        description?: string;
+        code?: string;
+        status?: FleetTireStatus;
+        size?: string;
+        truckId?: string;
+        statusReason?: string;
+        axleNumber?: number;
+        side?: FleetTireSide;
+        assemblyType?: FleetTireAssemblyType;
+        dualPosition?: FleetTireDualPosition;
+        brand?: string;
+        model?: string;
+        serialNumber?: string;
+    }, {
+        description?: unknown;
+        code?: unknown;
+        status?: FleetTireStatus;
+        size?: unknown;
+        truckId?: unknown;
+        statusReason?: unknown;
+        axleNumber?: number;
+        side?: FleetTireSide;
+        assemblyType?: FleetTireAssemblyType;
+        dualPosition?: FleetTireDualPosition;
+        brand?: unknown;
+        model?: unknown;
+        serialNumber?: unknown;
+    }>, {
+        description?: string;
+        code?: string;
+        status?: FleetTireStatus;
+        size?: string;
+        truckId?: string;
+        statusReason?: string;
+        axleNumber?: number;
+        side?: FleetTireSide;
+        assemblyType?: FleetTireAssemblyType;
+        dualPosition?: FleetTireDualPosition;
+        brand?: string;
+        model?: string;
+        serialNumber?: string;
+    }, {
+        description?: unknown;
+        code?: unknown;
+        status?: FleetTireStatus;
+        size?: unknown;
+        truckId?: unknown;
+        statusReason?: unknown;
+        axleNumber?: number;
+        side?: FleetTireSide;
+        assemblyType?: FleetTireAssemblyType;
+        dualPosition?: FleetTireDualPosition;
+        brand?: unknown;
+        model?: unknown;
+        serialNumber?: unknown;
+    }>;
+}
+export declare class UpdateFleetTireDto {
+    static schema: z.ZodEffects<z.ZodObject<{
+        truckId: z.ZodEffects<z.ZodOptional<z.ZodUnion<[z.ZodString, z.ZodNull]>>, string, unknown>;
+        axleNumber: z.ZodOptional<z.ZodNumber>;
+        side: z.ZodOptional<z.ZodNativeEnum<typeof FleetTireSide>>;
+        assemblyType: z.ZodOptional<z.ZodNativeEnum<typeof FleetTireAssemblyType>>;
+        dualPosition: z.ZodOptional<z.ZodNullable<z.ZodNativeEnum<typeof FleetTireDualPosition>>>;
+        brand: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        model: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        size: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        serialNumber: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        code: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        status: z.ZodOptional<z.ZodNativeEnum<typeof FleetTireStatus>>;
+        statusReason: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+        description: z.ZodEffects<z.ZodOptional<z.ZodNullable<z.ZodString>>, string, unknown>;
+    }, "strip", z.ZodTypeAny, {
+        description?: string;
+        code?: string;
+        status?: FleetTireStatus;
+        size?: string;
+        truckId?: string;
+        statusReason?: string;
+        axleNumber?: number;
+        side?: FleetTireSide;
+        assemblyType?: FleetTireAssemblyType;
+        dualPosition?: FleetTireDualPosition;
+        brand?: string;
+        model?: string;
+        serialNumber?: string;
+    }, {
+        description?: unknown;
+        code?: unknown;
+        status?: FleetTireStatus;
+        size?: unknown;
+        truckId?: unknown;
+        statusReason?: unknown;
+        axleNumber?: number;
+        side?: FleetTireSide;
+        assemblyType?: FleetTireAssemblyType;
+        dualPosition?: FleetTireDualPosition;
+        brand?: unknown;
+        model?: unknown;
+        serialNumber?: unknown;
+    }>, {
+        description?: string;
+        code?: string;
+        status?: FleetTireStatus;
+        size?: string;
+        truckId?: string;
+        statusReason?: string;
+        axleNumber?: number;
+        side?: FleetTireSide;
+        assemblyType?: FleetTireAssemblyType;
+        dualPosition?: FleetTireDualPosition;
+        brand?: string;
+        model?: string;
+        serialNumber?: string;
+    }, {
+        description?: unknown;
+        code?: unknown;
+        status?: FleetTireStatus;
+        size?: unknown;
+        truckId?: unknown;
+        statusReason?: unknown;
+        axleNumber?: number;
+        side?: FleetTireSide;
+        assemblyType?: FleetTireAssemblyType;
+        dualPosition?: FleetTireDualPosition;
+        brand?: unknown;
+        model?: unknown;
+        serialNumber?: unknown;
+    }>;
+}
+export declare class FleetTirePaginationDto {
+    static schema: z.ZodObject<{
+        page: z.ZodEffects<z.ZodDefault<z.ZodNumber>, number, unknown>;
+        limit: z.ZodEffects<z.ZodDefault<z.ZodNumber>, number, unknown>;
+        truckId: z.ZodEffects<z.ZodOptional<z.ZodString>, string, unknown>;
+        sortBy: z.ZodDefault<z.ZodEnum<["axleNumber", "status", "createdAt", "side", "assemblyType"]>>;
+        sortOrder: z.ZodDefault<z.ZodEnum<["asc", "desc"]>>;
+    }, "strip", z.ZodTypeAny, {
+        page?: number;
+        limit?: number;
+        sortBy?: "createdAt" | "status" | "axleNumber" | "side" | "assemblyType";
+        sortOrder?: "asc" | "desc";
+        truckId?: string;
+    }, {
+        page?: unknown;
+        limit?: unknown;
+        sortBy?: "createdAt" | "status" | "axleNumber" | "side" | "assemblyType";
+        sortOrder?: "asc" | "desc";
+        truckId?: unknown;
+    }>;
+}

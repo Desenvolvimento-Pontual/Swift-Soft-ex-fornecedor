@@ -1,0 +1,8 @@
+{
+  "created": "Compartment created successfully",
+  "listed": "Compartments listed successfully",
+  "empty": "No compartments found",
+  "found": "Compartment found",
+  "updated": "Compartment updated successfully",
+  "deleted": "Compartment removed successfully"
+}

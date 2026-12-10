@@ -1,0 +1,8 @@
+{
+  "created": "Truck created successfully",
+  "listed": "Trucks listed successfully",
+  "empty": "No trucks found",
+  "found": "Truck found",
+  "updated": "Truck updated successfully",
+  "deleted": "Truck removed successfully"
+}

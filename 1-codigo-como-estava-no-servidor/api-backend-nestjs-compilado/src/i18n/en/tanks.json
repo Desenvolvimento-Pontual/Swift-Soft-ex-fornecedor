@@ -1,0 +1,8 @@
+{
+  "created": "Tank created successfully",
+  "listed": "Tanks listed successfully",
+  "empty": "No tanks found",
+  "found": "Tank found",
+  "updated": "Tank updated successfully",
+  "deleted": "Tank removed successfully"
+}

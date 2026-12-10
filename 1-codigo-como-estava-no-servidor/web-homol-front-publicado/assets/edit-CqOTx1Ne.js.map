@@ -1,0 +1,1 @@
+{"version":3,"file":"edit-CqOTx1Ne.js","sources":["../../src/pages/contracts/[id]/edit.tsx"],"sourcesContent":["import ContractForm from 'sections/contracts/ContractForm';\n\nexport default function EditContractPage() {\n  return <ContractForm />;\n}\n"],"names":["EditContractPage","ContractForm"],"mappings":"kiBAEA,SAAwBA,GAAmB,CACzC,SAAQC,EAAA,EAAY,CACtB"}

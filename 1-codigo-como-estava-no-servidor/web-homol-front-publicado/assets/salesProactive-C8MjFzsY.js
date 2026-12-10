@@ -1,0 +1,2 @@
+import{c as n}from"./index-CoKrgr8r.js";function r(t){return t&&typeof t=="object"&&"data"in t&&t.data!==void 0?t.data:t}async function o(t=20){const{data:i}=await n.get("/sales-proactive/opportunities",{params:{limit:t}});return r(i)??[]}async function e(t={}){const{data:i}=await n.get("/sales-proactive/follow-ups",{params:{all:t.all?1:void 0,limit:t.limit}});return r(i)??[]}function s(t){return t==="critical"?"error":t==="warning"?"warning":"info"}export{o as a,e as g,s};
+//# sourceMappingURL=salesProactive-C8MjFzsY.js.map

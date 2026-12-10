@@ -1,0 +1,9 @@
+{
+  "created": "Documento do caminhao cadastrado com sucesso",
+  "listed": "Documentos do caminhao listados com sucesso",
+  "empty": "Nenhum documento de caminhao encontrado",
+  "found": "Documento do caminhao encontrado",
+  "updated": "Documento do caminhao atualizado com sucesso",
+  "deleted": "Documento do caminhao removido com sucesso",
+  "status_reason_required": "status_reason e obrigatorio para o status informado"
+}

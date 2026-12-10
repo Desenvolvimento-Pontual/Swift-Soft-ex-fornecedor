@@ -1,0 +1,62 @@
+{
+    "failed": "Falló la validación",
+    "phone": {
+        "required": "Teléfono es requerido",
+        "invalid": "Teléfono inválido. Ingrese solo números"
+    },
+    "name": {
+        "required": "Nombre es requerido"
+    },
+    "email": {
+        "required": "Email es requerido",
+        "invalid_email": "Email debe ser válido"
+    },
+    "password": {
+        "required": "Contraseña es requerida",
+        "min_length": "Contraseña debe tener al menos {minimum} caracteres",
+        "uppercase": "Contraseña debe contener al menos una letra mayúscula",
+        "lowercase": "Contraseña debe contener al menos una letra minúscula",
+        "number": "Contraseña debe contener al menos un número",
+        "special": "Contraseña debe contener al menos un carácter especial",
+        "must_differ": "La nueva contraseña debe ser diferente de la contraseña actual"
+    },
+    "cpf": {
+        "required": "CPF es obligatorio",
+        "cpf_length": "CPF debe tener exactamente 11 dígitos"
+    },
+    "cnpj": {
+        "cnpj_length": "CNPJ debe tener exactamente 14 dígitos"
+    },
+    "website": {
+        "invalid_url": "URL del sitio web debe ser válida"
+    },
+    "file_url": {
+        "required": "El archivo del documento es obligatorio"
+    },
+    "roleId": {
+        "required": "Rol es requerido"
+    },
+    "invalid_date": "Fecha inválida",
+    "description": {
+        "invalid_type": "La descripción debe ser un texto. Use null, cadena vacía u omita el campo si no desea proporcionar una descripción"
+    },
+    "identifier": {
+        "required": "El identificador es obligatorio"
+    },
+    "capacity": {
+        "positive": "La capacidad (litros) debe ser un número positivo"
+    },
+    "sequence": {
+        "min": "La secuencia debe ser un entero mayor o igual a 1"
+    },
+    "axle_number": {
+        "min": "El numero de eje debe ser un entero mayor o igual a 1"
+    },
+    "dual_position": {
+        "single_must_be_null": "dual_position no debe informarse cuando assembly_type es single",
+        "required_for_dual": "dual_position es obligatorio cuando assembly_type es dual"
+    },
+    "status_reason": {
+        "required_for_status": "status_reason es obligatorio para el estado informado"
+    }
+}

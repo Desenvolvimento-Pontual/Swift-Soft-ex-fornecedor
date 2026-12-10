@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+*.dump
+*.pem
+*.key
+uploads/
+.wwebjs_auth/

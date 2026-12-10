@@ -1,0 +1,12 @@
+[
+  {
+    "name": "api-homol",
+    "script": "/var/www/homol/api-homol.pontualpetroleo.com.br/src/main.js",
+    "cwd": "/var/www/homol/api-homol.pontualpetroleo.com.br"
+  },
+  {
+    "name": "storage-homol",
+    "script": "/var/www/homol/storage-homol.pontualpetroleo.com.br/main.js",
+    "cwd": "/var/www/homol/storage-homol.pontualpetroleo.com.br"
+  }
+]

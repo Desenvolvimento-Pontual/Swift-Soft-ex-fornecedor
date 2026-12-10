@@ -1,0 +1,12 @@
+{
+  "created": "Pneu cadastrado com sucesso",
+  "listed": "Pneus listados com sucesso",
+  "empty": "Nenhum pneu encontrado",
+  "found": "Pneu encontrado",
+  "updated": "Pneu atualizado com sucesso",
+  "deleted": "Pneu removido com sucesso",
+  "single_dual_position_invalid": "dual_position nao deve ser informado quando assembly_type for single",
+  "dual_dual_position_required": "dual_position e obrigatorio quando assembly_type for dual",
+  "status_reason_required": "status_reason e obrigatorio para o status informado",
+  "position_already_exists": "Ja existe um pneu ativo nesta posicao do caminhao"
+}

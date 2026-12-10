@@ -1,0 +1,1 @@
+{"version":3,"file":"new-kknHVK0Q.js","sources":["../../src/pages/contracts/new.tsx"],"sourcesContent":["import ContractForm from 'sections/contracts/ContractForm';\n\nexport default function NewContractPage() {\n  return <ContractForm />;\n}\n"],"names":["NewContractPage","ContractForm"],"mappings":"kiBAEA,SAAwBA,GAAkB,CACxC,SAAQC,EAAA,EAAY,CACtB"}

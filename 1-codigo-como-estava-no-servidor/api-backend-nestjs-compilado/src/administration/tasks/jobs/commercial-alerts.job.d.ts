@@ -1,0 +1,31 @@
+import { Repository } from 'typeorm';
+import { CommercialSnapshot } from '../../snapshots/entities/commercial-snapshot.entity';
+import { Customer } from '../../customers/entities/customer.entity';
+import { Negotiation } from '../../negotiations/negotiation.entity';
+import { Task } from '../entities/task.entity';
+import { CommercialMetricsRefreshJob } from './commercial-metrics-refresh.job';
+export declare class CommercialAlertsJob {
+    private readonly taskRepo;
+    private readonly negotiationRepo;
+    private readonly customerRepo;
+    private readonly snapshotRepo;
+    private readonly commercialMetricsRefreshJob;
+    private readonly logger;
+    constructor(taskRepo: Repository<Task>, negotiationRepo: Repository<Negotiation>, customerRepo: Repository<Customer>, snapshotRepo: Repository<CommercialSnapshot>, commercialMetricsRefreshJob: CommercialMetricsRefreshJob);
+    run(): Promise<void>;
+    private alertNoRepurchase;
+    private alertStaleNegotiations;
+    private alertFollowUpNeeded;
+    private alertVolumeDrop;
+    private hasOpenTask;
+    private createAlertTask;
+    private createSnapshot;
+    private openTasksCount;
+    private resolveNegotiationValue;
+    private negotiationLabel;
+    private alertDescription;
+    private daysAgo;
+    private daysBetween;
+    private startOfDay;
+    private toNumber;
+}

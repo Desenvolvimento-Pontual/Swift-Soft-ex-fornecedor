@@ -1,0 +1,2 @@
+import{c as t}from"./index-CoKrgr8r.js";const s=async(a,r)=>{try{return{valid:!0,message:(await t.post("/auth/token/check",{type:a,token:r})).data?.message}}catch(e){return{valid:!1,message:e.response?.data?.message||"Token inválido ou expirado"}}},n=()=>new URLSearchParams(location.hash.replace(/^#/,"")).get("t")??new URLSearchParams(location.search).get("token"),c=()=>{history.replaceState(null,"",location.pathname)};export{c as a,s as c,n as e};
+//# sourceMappingURL=token-utils-KseLzHhI.js.map

@@ -1,0 +1,135 @@
+import { Repository } from 'typeorm';
+import { I18nService } from 'nestjs-i18n';
+import { PricingBasis, Product, MeasurementUnit, ProductCategory } from './product.entity';
+import { ProductAudit } from './entities/product-audit.entity';
+import { CreateProductInput, ProductPaginationInput, UpdateProductInput } from './products.schema';
+import { User } from '../users/user.entity';
+import { Company } from '../company/company.entity';
+export declare class ProductsService {
+    private productRepo;
+    private productAuditRepo;
+    private userRepo;
+    private companyRepo;
+    private i18n;
+    constructor(productRepo: Repository<Product>, productAuditRepo: Repository<ProductAudit>, userRepo: Repository<User>, companyRepo: Repository<Company>, i18n: I18nService);
+    private getLang;
+    private requesterCompanyId;
+    private recordProductAudit;
+    private resolveAllowedUnits;
+    private withMargin;
+    create(data: CreateProductInput, requesterId: string): Promise<{
+        message: string;
+        data: {
+            marginValue: number;
+            marginPercent: number;
+            litersPerDefaultUnit: number;
+            id: string;
+            companyId: string;
+            code: string | null;
+            name: string;
+            kind: import("./product.entity").ProductKind;
+            category: ProductCategory | null;
+            allowedUnits: MeasurementUnit[];
+            defaultUnit: MeasurementUnit;
+            pricingBasis: PricingBasis;
+            unitVolumeLiters: string | null;
+            gallonVolumeLiters: string | null;
+            costPrice: string;
+            salePrice: string;
+            isActive: boolean;
+            createdAt: Date;
+            updatedAt: Date;
+            deletedAt: Date | null;
+            company?: Company;
+        };
+    }>;
+    list(query: ProductPaginationInput, requesterId: string): Promise<{
+        message: string;
+        data: {
+            marginValue: number;
+            marginPercent: number;
+            litersPerDefaultUnit: number;
+            id: string;
+            companyId: string;
+            code: string | null;
+            name: string;
+            kind: import("./product.entity").ProductKind;
+            category: ProductCategory | null;
+            allowedUnits: MeasurementUnit[];
+            defaultUnit: MeasurementUnit;
+            pricingBasis: PricingBasis;
+            unitVolumeLiters: string | null;
+            gallonVolumeLiters: string | null;
+            costPrice: string;
+            salePrice: string;
+            isActive: boolean;
+            createdAt: Date;
+            updatedAt: Date;
+            deletedAt: Date | null;
+            company?: Company;
+        }[];
+        pagination: {
+            page: number;
+            limit: number;
+            total: number;
+            totalPages: number;
+            hasNextPage: boolean;
+            hasPreviousPage: boolean;
+        };
+    }>;
+    findOne(id: string, requesterId: string): Promise<{
+        message: string;
+        data: {
+            marginValue: number;
+            marginPercent: number;
+            litersPerDefaultUnit: number;
+            id: string;
+            companyId: string;
+            code: string | null;
+            name: string;
+            kind: import("./product.entity").ProductKind;
+            category: ProductCategory | null;
+            allowedUnits: MeasurementUnit[];
+            defaultUnit: MeasurementUnit;
+            pricingBasis: PricingBasis;
+            unitVolumeLiters: string | null;
+            gallonVolumeLiters: string | null;
+            costPrice: string;
+            salePrice: string;
+            isActive: boolean;
+            createdAt: Date;
+            updatedAt: Date;
+            deletedAt: Date | null;
+            company?: Company;
+        };
+    }>;
+    update(id: string, data: UpdateProductInput, requesterId: string): Promise<{
+        message: string;
+        data: {
+            marginValue: number;
+            marginPercent: number;
+            litersPerDefaultUnit: number;
+            id: string;
+            companyId: string;
+            code: string | null;
+            name: string;
+            kind: import("./product.entity").ProductKind;
+            category: ProductCategory | null;
+            allowedUnits: MeasurementUnit[];
+            defaultUnit: MeasurementUnit;
+            pricingBasis: PricingBasis;
+            unitVolumeLiters: string | null;
+            gallonVolumeLiters: string | null;
+            costPrice: string;
+            salePrice: string;
+            isActive: boolean;
+            createdAt: Date;
+            updatedAt: Date;
+            deletedAt: Date | null;
+            company?: Company;
+        };
+    }>;
+    remove(id: string, requesterId: string): Promise<{
+        message: string;
+    }>;
+}

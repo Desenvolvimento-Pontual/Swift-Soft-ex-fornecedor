@@ -1,0 +1,277 @@
+import { CustomersService } from './customers.service';
+import { CreateCustomerBody, CreateBranchBody } from './http-bodies';
+import { UpdateCustomerDto } from './dto/update-customer.dto';
+import { CreateAddressDto } from './dto/address.dto';
+import { UpdateAddressDto } from './dto/update-address.dto';
+import { LinkPersonDto } from './dto/link-person.dto';
+import { UpdateCompanyDto } from './dto/update-company.dto';
+import { ListCustomersDto } from './dto/list-customers.dto';
+export declare class CustomersController {
+    private readonly svc;
+    constructor(svc: CustomersService);
+    listCompanies(q?: string, search?: string, requesterId?: string): any;
+    listPeople(q?: string, search?: string, requesterId?: string): any;
+    consultCnpj(cnpj: string): Promise<{
+        cnpj: string;
+        razaoSocial: any;
+        nomeFantasia: any;
+        situacao: any;
+        dataSituacao: any;
+        motivoSituacao: any;
+        naturezaJuridica: any;
+        porte: any;
+        abertura: any;
+        atividadePrincipal: {
+            codigo: any;
+            descricao: any;
+        };
+        atividadesSecundarias: any;
+        endereco: {
+            logradouro: any;
+            numero: any;
+            complemento: any;
+            bairro: any;
+            municipio: any;
+            uf: any;
+            cep: any;
+            pais: any;
+        };
+        contato: {
+            telefone: any;
+            email: any;
+        };
+        capitalSocial: any;
+        ultimaAtualizacao: any;
+        extra: any;
+    }>;
+    consultCnpjReceitaFederal(cnpj: string): Promise<{
+        cnpj: string;
+        razaoSocial: any;
+        nomeFantasia: any;
+        situacao: any;
+        dataSituacao: any;
+        motivoSituacao: any;
+        naturezaJuridica: any;
+        porte: any;
+        abertura: any;
+        atividadePrincipal: {
+            codigo: any;
+            descricao: any;
+        };
+        atividadesSecundarias: any;
+        endereco: {
+            logradouro: any;
+            numero: any;
+            complemento: any;
+            bairro: any;
+            municipio: any;
+            uf: any;
+            cep: any;
+            pais: any;
+        };
+        contato: {
+            telefone: any;
+            email: any;
+        };
+        capitalSocial: any;
+        ultimaAtualizacao: any;
+        extra: any;
+    }>;
+    customers360(search?: string, q?: string, page?: string | number, limit?: string | number, status?: 'current' | 'overdue', requesterId?: string): Promise<import("./dto/customers-360-response.dto").Customers360Response>;
+    listAllCustomers(params: ListCustomersDto, requesterId: string): Promise<any>;
+    create(dto: CreateCustomerBody, userId: string): Promise<{
+        person: import("./entities").CustomerPerson;
+        branches: import("./entities").CustomerBranch[];
+        id: string;
+        kind: import("./entities").CustomerKind;
+        displayName: string;
+        isActive: boolean;
+        createdById: string | null;
+        lastPurchaseDate: Date | null;
+        avgVolumeLast90Days: number | null;
+        avgVolumePrev90Days: number | null;
+        createdAt: Date;
+        updatedAt: Date;
+        deletedAt: Date | null;
+        company?: import("./entities").CustomerCompany;
+        parentBranches?: import("./entities").CustomerBranch[];
+    } | {
+        company: {
+            parent: {
+                customer: import("./entities").Customer;
+            };
+            id: string;
+            customerId: string;
+            legalName: string;
+            tradeName: string | null;
+            cnpj: string;
+            stateRegistration: string | null;
+            municipalRegistration: string | null;
+            email: string | null;
+            phone: string | null;
+            status: string | null;
+            openingDate: Date | null;
+            legalNature: string | null;
+            size: string | null;
+            mainActivity: string | null;
+            secondaryActivities: string[] | null;
+            createdAt: Date;
+            updatedAt: Date;
+            deletedAt: Date | null;
+            customer?: import("./entities").Customer;
+            addresses?: import("./entities").Address[];
+            links?: import("./entities").CompanyPersonLink[];
+        };
+        branches: import("./entities").CustomerBranch[];
+        id: string;
+        kind: import("./entities").CustomerKind;
+        displayName: string;
+        isActive: boolean;
+        createdById: string | null;
+        lastPurchaseDate: Date | null;
+        avgVolumeLast90Days: number | null;
+        avgVolumePrev90Days: number | null;
+        createdAt: Date;
+        updatedAt: Date;
+        deletedAt: Date | null;
+        person?: import("./entities").CustomerPerson;
+        parentBranches?: import("./entities").CustomerBranch[];
+    }>;
+    findOne(id: string, tree?: boolean): Promise<import("./entities").Customer>;
+    update(id: string, dto: UpdateCustomerDto): Promise<{
+        person: import("./entities").CustomerPerson;
+        branches: import("./entities").CustomerBranch[];
+        id: string;
+        kind: import("./entities").CustomerKind;
+        displayName: string;
+        isActive: boolean;
+        createdById: string | null;
+        lastPurchaseDate: Date | null;
+        avgVolumeLast90Days: number | null;
+        avgVolumePrev90Days: number | null;
+        createdAt: Date;
+        updatedAt: Date;
+        deletedAt: Date | null;
+        company?: import("./entities").CustomerCompany;
+        parentBranches?: import("./entities").CustomerBranch[];
+    } | {
+        company: {
+            parent: {
+                customer: import("./entities").Customer;
+            };
+            id: string;
+            customerId: string;
+            legalName: string;
+            tradeName: string | null;
+            cnpj: string;
+            stateRegistration: string | null;
+            municipalRegistration: string | null;
+            email: string | null;
+            phone: string | null;
+            status: string | null;
+            openingDate: Date | null;
+            legalNature: string | null;
+            size: string | null;
+            mainActivity: string | null;
+            secondaryActivities: string[] | null;
+            createdAt: Date;
+            updatedAt: Date;
+            deletedAt: Date | null;
+            customer?: import("./entities").Customer;
+            addresses?: import("./entities").Address[];
+            links?: import("./entities").CompanyPersonLink[];
+        };
+        branches: import("./entities").CustomerBranch[];
+        id: string;
+        kind: import("./entities").CustomerKind;
+        displayName: string;
+        isActive: boolean;
+        createdById: string | null;
+        lastPurchaseDate: Date | null;
+        avgVolumeLast90Days: number | null;
+        avgVolumePrev90Days: number | null;
+        createdAt: Date;
+        updatedAt: Date;
+        deletedAt: Date | null;
+        person?: import("./entities").CustomerPerson;
+        parentBranches?: import("./entities").CustomerBranch[];
+    }>;
+    updateCompany(customerId: string, dto: UpdateCompanyDto): Promise<{
+        person: import("./entities").CustomerPerson;
+        branches: import("./entities").CustomerBranch[];
+        id: string;
+        kind: import("./entities").CustomerKind;
+        displayName: string;
+        isActive: boolean;
+        createdById: string | null;
+        lastPurchaseDate: Date | null;
+        avgVolumeLast90Days: number | null;
+        avgVolumePrev90Days: number | null;
+        createdAt: Date;
+        updatedAt: Date;
+        deletedAt: Date | null;
+        company?: import("./entities").CustomerCompany;
+        parentBranches?: import("./entities").CustomerBranch[];
+    } | {
+        company: {
+            parent: {
+                customer: import("./entities").Customer;
+            };
+            id: string;
+            customerId: string;
+            legalName: string;
+            tradeName: string | null;
+            cnpj: string;
+            stateRegistration: string | null;
+            municipalRegistration: string | null;
+            email: string | null;
+            phone: string | null;
+            status: string | null;
+            openingDate: Date | null;
+            legalNature: string | null;
+            size: string | null;
+            mainActivity: string | null;
+            secondaryActivities: string[] | null;
+            createdAt: Date;
+            updatedAt: Date;
+            deletedAt: Date | null;
+            customer?: import("./entities").Customer;
+            addresses?: import("./entities").Address[];
+            links?: import("./entities").CompanyPersonLink[];
+        };
+        branches: import("./entities").CustomerBranch[];
+        id: string;
+        kind: import("./entities").CustomerKind;
+        displayName: string;
+        isActive: boolean;
+        createdById: string | null;
+        lastPurchaseDate: Date | null;
+        avgVolumeLast90Days: number | null;
+        avgVolumePrev90Days: number | null;
+        createdAt: Date;
+        updatedAt: Date;
+        deletedAt: Date | null;
+        person?: import("./entities").CustomerPerson;
+        parentBranches?: import("./entities").CustomerBranch[];
+    }>;
+    remove(id: string): Promise<{
+        message: string;
+    }>;
+    listAddresses(customerId: string): Promise<import("./entities").Address[]>;
+    addAddress(customerId: string, dto: CreateAddressDto): Promise<import("./entities").Address>;
+    updateAddress(customerId: string, addressId: string, dto: UpdateAddressDto): Promise<import("./entities").Address>;
+    deleteAddress(customerId: string, addressId: string): Promise<{
+        message: string;
+    }>;
+    listCompanyPeople(customerId: string): Promise<import("./entities").CompanyPersonLink[]>;
+    linkPerson(customerId: string, dto: LinkPersonDto): Promise<import("./entities").CompanyPersonLink>;
+    unlinkPerson(customerId: string, personId: string): Promise<{
+        message: string;
+    }>;
+    listBranches(customerId: string): Promise<import("./entities").CustomerBranch[]>;
+    createBranch(customerId: string, dto: CreateBranchBody): Promise<import("./entities").CustomerBranch>;
+    linkExistingBranch(customerId: string, childId: string): Promise<import("./entities").CustomerBranch>;
+    removeBranch(customerId: string, childId: string): Promise<{
+        message: string;
+    }>;
+}

@@ -1,0 +1,9 @@
+{
+  "created": "Documento del camion creado correctamente",
+  "listed": "Documentos del camion listados correctamente",
+  "empty": "No se encontraron documentos de camion",
+  "found": "Documento del camion encontrado",
+  "updated": "Documento del camion actualizado correctamente",
+  "deleted": "Documento del camion eliminado correctamente",
+  "status_reason_required": "status_reason es obligatorio para el estado informado"
+}

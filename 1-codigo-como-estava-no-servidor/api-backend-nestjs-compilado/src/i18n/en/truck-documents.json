@@ -1,0 +1,9 @@
+{
+  "created": "Truck document created successfully",
+  "listed": "Truck documents listed successfully",
+  "empty": "No truck documents found",
+  "found": "Truck document found",
+  "updated": "Truck document updated successfully",
+  "deleted": "Truck document removed successfully",
+  "status_reason_required": "status_reason is required for the provided status"
+}

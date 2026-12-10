@@ -1,0 +1,14 @@
+# Apache — SPA (React/Vite): entrega ficheiros existentes; resto → index.html
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
+
+# Garantir que o .htaccess é lido (alguns hosts desativam por defeito)
+<IfModule mod_negotiation.c>
+  Options -MultiViews
+</IfModule>
